@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Critical Update: Project Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .terminal-text { font-family: 'Courier New', Courier, monospace; }
+        .heart { animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    </style>
+</head>
+<body class="bg-slate-900 text-green-400 p-6 flex flex-col items-center justify-center min-h-screen">
+
+    <div class="max-w-md w-full border-2 border-green-500 p-6 rounded-lg shadow-2xl bg-black">
+        <h1 class="text-xl font-bold mb-4 terminal-text uppercase tracking-widest text-center border-b border-green-500 pb-2">
+            System Analysis: Relationship.v2
+        </h1>
+        
+        <div id="terminal" class="space-y-2 text-sm mb-6">
+            <p>> initializing love_tracker.py...</p>
+            <p>> loading memories...</p>
+            <p>> [SUCCESS] 365+ days of data found.</p>
+            <p>> calculating compatibility...</p>
+            <p>> result: <span class="text-white font-bold text-lg">MATCH_INFINITY</span></p>
+        </div>
+
+        <div class="text-center py-4">
+            <div class="text-6xl mb-4 heart text-red-500">❤️</div>
+            <p class="text-white text-lg font-semibold mb-6">
+                "I've analyzed the logs, and you're the only contributor I want in my main branch forever."
+            </p>
+            
+            <button onclick="acceptProposal()" class="bg-green-600 hover:bg-green-500 text-black font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105">
+                ACCEPT PULL REQUEST
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function acceptProposal() {
+            alert("SUCCESS! Commit Hash: FOREVER-WITH-YOU. \n\nI love you! Look up... I have something for you.");
+            // Optional: Redirect to a video or photo gallery
+        }
+    </script>
+</body>
+</html>
